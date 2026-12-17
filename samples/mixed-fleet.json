@@ -1,0 +1,8 @@
+{"appliances": [
+ {"name": "edge-1", "build": "14.1-60.12", "gateway_types": ["ssl-vpn"], "aaa_vserver": false, "email_otp_action": false, "rtsp_alg": false, "saml_action": true, "webauth_action": false, "kba": false},
+ {"name": "edge-2", "build": "13.1-64.39", "gateway_types": ["ica-proxy"], "aaa_vserver": true, "email_otp_action": true},
+ {"name": "edge-3", "build": "14.1-73.57", "gateway_types": ["ssl-vpn"]},
+ {"name": "edge-4", "build": "13.1-50.10"},
+ {"name": "edge-5", "build": "14.1-70.00", "gateway_types": [], "aaa_vserver": false, "email_otp_action": true},
+ {"name": "edge-6", "build": "12.1-65.10", "gateway_types": ["ssl-vpn"]}
+]}
