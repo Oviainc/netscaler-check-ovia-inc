@@ -1,5 +1,20 @@
 # NetScaler Check, an OVIA original
 
+Check Citrix NetScaler appliances against CVE-2026-107412 and the CTX697305 bulletin cluster, from build and configuration facts or an inventory file.
+
+Sample output, on the bundled mixed fleet sample (trimmed):
+
+```text
+edge-1 -> EXPOSED
+   - build: VULNERABLE -- build 14.1-60.12 predates the fixed build 14.1-73.57
+   - CVE-2026-107412: EXPOSED -- vulnerable build configured as Gateway (ssl-vpn)
+   - CVE-2026-107413: AT RISK -- vulnerable build with SAML action enabled (8.7)
+edge-2 -> PATCHED
+   - build: PATCHED -- build 13.1-64.39 is at or past the fixed build 13.1-64.39
+```
+
+Run it: `python3 netscaler_check.py --inventory samples/mixed-fleet.json`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
