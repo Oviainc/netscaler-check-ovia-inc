@@ -59,6 +59,22 @@ Disclosed Nov 13, 2026. Neither lead nor partner sits in CISA KEV and no public 
 
 Verdicts cover the appliances and fields supplied. Branches other than 14.1 and 13.1 return UNKNOWN because the bulletin lines verified for this check cover those two; a verdict on another branch waits on the bulletin's own fixed-build line for that branch.
 
+## The checker fleet
+
+Eleven single-purpose checkers, each one free to run and read, each one the front door of a managed OVIA review:
+
+- [agent-skill-vet](https://github.com/Oviainc/agent-skill-vet-ovia-inc): vet an agent skill before install, without running it.
+- [java4shell-check](https://github.com/Oviainc/java4shell-check-ovia-inc): find Log4Shell exposure in Java estates.
+- [sam-mcp-check](https://github.com/Oviainc/sam-mcp-check-ovia-inc): check an MCP server configuration before it is trusted.
+- [fuxa-check](https://github.com/Oviainc/fuxa-check-ovia-inc): check a FUXA SCADA deployment for exposed surfaces.
+- [gt13-checkpoint-check](https://github.com/Oviainc/gt13-checkpoint-check-ovia-inc): check Check Point gateway posture.
+- [nfs2root-check](https://github.com/Oviainc/nfs2root-check-ovia-inc): find NFS exports that hand out root.
+- [checkout-skimmer-scan](https://github.com/Oviainc/checkout-skimmer-scan-ovia-inc): scan a checkout page for skimmer injections.
+- [cicd-posture-check](https://github.com/Oviainc/cicd-posture-check-ovia-inc): check CI/CD pipeline posture.
+- [pqc-inventory-check](https://github.com/Oviainc/pqc-inventory-check-ovia-inc): inventory cryptography for the post-quantum move.
+- [router-exposure-check](https://github.com/Oviainc/router-exposure-check-ovia-inc): check router exposure from the outside.
+- [netscaler-check](https://github.com/Oviainc/netscaler-check-ovia-inc): check NetScaler posture against current advisories.
+
 ## Licensing
 
 Licensing: developed by OVIA; OVIA retains all licensing rights. Commercial coverage is licensed directly by OVIA on licence-fee or monthly terms. The tool itself is not sold.
